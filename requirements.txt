@@ -1,0 +1,6 @@
+# Core dependencies
+# (None required - pure Python standard library)
+
+# Development dependencies
+pytest>=7.0
+pytest-cov>=4.0
